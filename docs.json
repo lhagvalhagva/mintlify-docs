@@ -11,58 +11,57 @@
   "navigation": {
     "tabs": [
       {
-        "tab": "Guides",
+        "tab": "Tutorial",
         "groups": [
           {
-            "group": "Getting started",
+            "group": "Tutorial",
             "pages": [
-              "index",
-              "quickstart",
-              "development"
-            ]
-          },
-          {
-            "group": "Customization",
-            "pages": [
-              "essentials/settings",
-              "essentials/navigation"
-            ]
-          },
-          {
-            "group": "Writing content",
-            "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
-            ]
-          },
-          {
-            "group": "AI tools",
-            "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
+              "unegui/introduction",
+              "unegui/getting-started",
+              "unegui/creating-listing",
+              "unegui/optimizing-listing"
             ]
           }
         ]
       },
       {
-        "tab": "API reference",
+        "tab": "Procedure",
         "groups": [
           {
-            "group": "API documentation",
+            "group": "Procedure",
             "pages": [
-              "api-reference/introduction"
+              "unegui/procedure/introduction",
+              "unegui/procedure/step-1-login",
+              "unegui/procedure/step-2-add-listing",
+              "unegui/procedure/step-3-category",
+              "unegui/procedure/step-4-form",
+              "unegui/procedure/step-5-price",
+              "unegui/procedure/step-6-location",
+              "unegui/procedure/step-7-images",
+              "unegui/procedure/step-8-contact",
+              "unegui/procedure/step-9-review",
+              "unegui/procedure/step-10-publish",
+              "unegui/procedure/after-publishing",
+              "unegui/procedure/common-errors"
             ]
-          },
+          }
+        ]
+      },
+      {
+        "tab": "Reference",
+        "groups": [
           {
-            "group": "Endpoint examples",
+            "group": "Unegui Reference",
             "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
+              "unegui/reference/introduction",
+              "unegui/reference/system-structure",
+              "unegui/reference/categories",
+              "unegui/reference/user-features",
+              "unegui/reference/listing-features",
+              "unegui/reference/search",
+              "unegui/reference/chat",
+              "unegui/reference/premium",
+              "unegui/reference/location"
             ]
           }
         ]
@@ -76,8 +75,8 @@
           "icon": "book-open-cover"
         },
         {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
+          "anchor": "Unegui.mn",
+          "href": "https://unegui.mn",
           "icon": "newspaper"
         }
       ]
